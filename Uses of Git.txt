@@ -1,0 +1,8 @@
+Uses of Git
+Git helps track changes in source code.
+It allows multiple developers to work on the same project.
+Git stores project history and previous versions.
+It helps in creating branches for new features.
+Git makes collaboration easier in software development.
+It allows backup of project files.
+Git helps developers fix mistakes by restoring older versions.
